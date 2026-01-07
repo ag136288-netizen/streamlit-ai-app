@@ -1,11 +1,11 @@
 import streamlit as st
 
-st.set_page_config(page_title="My AI App", page_icon="🤖")
+st.set_page_config(page_title="My First AI App")
 
-st.title("🤖 Welcome to My AI")
-st.write("Congratulations! Your AI app is live.")
+st.title("🤖 My First AI App")
+st.write("Welcome! Ye meri pehli AI app hai 🚀")
 
-name = st.text_input("Apna naam likho")
+user_input = st.text_input("Kuch bhi likho:")
 
-if name:
-    st.success(f"Hello {name}, welcome to your own AI!")
+if user_input:
+    st.success(f"Tumne likha: {user_input}")
